@@ -58,7 +58,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -304,10 +304,10 @@
             mods = <(MOD_LALT)>;
         };
 
-        mod_morph_l4_bs: mod_morph_l4_bs {
+        mod_morph_L5_dot: mod_morph_L5_dot {
             compatible = "zmk,behavior-mod-morph";
-            label = "MOD_MORPH_L4_BS";
-            bindings = <&kp F5>, <&kp BACKSPACE>;
+            label = "MOD_MORPH_L5_DOT";
+            bindings = <&kp COMMA>, <&kp PERIOD>;
 
             #binding-cells = <0>;
             mods = <(MOD_LALT)>;
@@ -381,7 +381,7 @@
 
         FUNCTION {
             bindings = <
-&trans           &trans  &trans  &trans        &trans                    &kp F1   &kp F2              &mod_morpf_L4_up     &kp F4    &mod_morph_l4_bs
+&trans           &trans  &trans  &trans        &trans                    &kp F1   &kp F2              &mod_morpf_L4_up     &kp F4    &mod_morph_L5_dot
 &trans           &trans  &trans  &kp LEFT_ALT  &trans                    &kp F6   &mod_morpf_L4_left  &mod_morph_l4_right  &kp F9    &kp F10
 &kp RIGHT_SHIFT  &trans  &trans  &kp F10       &trans                    &kp F11  &mod_morpf_L4_down  &trans               &kp UP    &trans
 &trans           &trans  &trans  &trans        &trans  &trans    &trans  &trans                       &kp LEFT             &kp DOWN  &kp RIGHT_ARROW
