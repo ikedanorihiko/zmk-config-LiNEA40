@@ -14,10 +14,9 @@ manifest:
 #      url-base: https://github.com/razilyis
 
 
-    - name: kot149
-      url-base: https://github.com
+#　　- name: kot149
+#      url-base: https://github.com
       
-
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -40,9 +39,9 @@ manifest:
 #      remote: razilyis
 #      revision: Dev-v0.3_inertial-scroll
 
-    - name: zmk-mouse-gesture
-      remote: kot149
-      revision: main
+#    - name: zmk-mouse-gesture
+#      remote: kot149
+#      revision: main
       
 # Add this:
     - name: prospector-zmk-module
